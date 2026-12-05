@@ -1,0 +1,52 @@
+Document Title: PM Vishwakarma and DC-MSME Micro-Enterprise Support Guidelines
+Issuing Authority: Office of Development Commissioner (MSME), Ministry of Micro, Small and Medium Enterprises, Government of India
+Circular & Guideline Date: 2024-03-01
+Official Portal: https://pmvishwakarma.gov.in / https://dcmsme.gov.in
+
+1. Introduction & Target Trades
+PM Vishwakarma is a central sector scheme created by the Ministry of MSME to extend end-to-end holistic support to traditional artisans and craftspeople who work with their hands and tools.
+Covers 18 Traditional Occupations:
+1. Tailor (Darzi)
+2. Carpenter (Suthar)
+3. Boat Maker
+4. Armourer
+5. Blacksmith (Lohar)
+6. Hammer and Tool Kit Maker
+7. Locksmith
+8. Sculptor (Moortikar / Stone Carver)
+9. Goldsmith (Sonar)
+10. Potter (Kumhaar)
+11. Cobbler (Charmakar / Shoesmith / Footwear artisan)
+12. Mason (Raajmistri)
+13. Basket / Mat / Broom Maker / Coir Weaver
+14. Doll & Toy Maker (Traditional)
+15. Barber (Naai)
+16. Garland Maker (Malakaar)
+17. Washerman (Dhobi)
+18. Fishing Net Maker
+
+2. Core Scheme Benefits
+- Recognition: PM Vishwakarma Certificate and Digital Identity Card recognizing the artisan.
+- Skill Upgradation:
+  * Basic Training: 5 to 7 days (40 hours) of practical training with a daily stipend of ₹500/day.
+  * Advanced Training: 15 days or more with daily stipend of ₹500/day.
+- Toolkit Incentive: A grant of ₹15,000 provided as an electronic voucher (e-RUPI) upon commencement of basic training to purchase modern tools (e.g. electric sewing machines, power shears for tailors).
+- Credit Support (Enterprise Loans):
+  * Collateral-free enterprise loan at a highly subsidized concessional interest rate fixed at 5% (with Ministry of MSME providing up to 8% interest subvention).
+  * First Tranche: Up to ₹1,00,000 with a repayment tenure of 18 months.
+  * Second Tranche: Up to ₹2,00,000 with a repayment tenure of 30 months for beneficiaries who have maintained standard loan accounts and adopted digital transactions.
+- Incentive for Digital Transactions: ₹1 per digital transaction for up to 100 transactions per month credited directly to the beneficiary account.
+- Marketing Support: Quality certification, branding, onboarding on GeM (Government e-Marketplace) and e-commerce portals.
+
+3. Eligibility
+- An artisan or craftsperson working on self-employment basis in one of the 18 specified trades.
+- Minimum age: 18 years on the date of registration.
+- Only one member per family (husband, wife, and unmarried children) is eligible.
+- Persons in government service or their family members are not eligible.
+- Applicant should not have availed credit under similar central or state schemes (such as PMEGP, PM SVANidhi, Mudra) in the past 5 years if that loan is active.
+
+4. Documents Required
+- Aadhaar Card (mandatory KYC).
+- Mobile Number linked with Aadhaar.
+- Bank Account Details (Account number, IFSC code).
+- Ration Card (for family verification; if unavailable, self-declaration of family members is permitted).

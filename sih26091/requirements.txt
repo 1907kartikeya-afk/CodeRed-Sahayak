@@ -1,0 +1,14 @@
+streamlit>=1.36
+langchain>=0.2
+langchain-community>=0.2
+langchain-groq>=0.1
+langchain-huggingface>=0.0.3
+chromadb>=0.5
+sentence-transformers>=3.0
+pypdf>=4.0
+python-dotenv>=1.0
+pandas>=2.0
+google-genai>=0.3.0
+gTTS>=2.5.0
+requests>=2.30.0
+pytest>=8.0.0

@@ -1,0 +1,40 @@
+Document Title: Pradhan Mantri MUDRA Yojana (PMMY) Operational Guidelines
+Issuing Authority: Department of Financial Services (DFS), Ministry of Finance, Government of India
+Circular & Guideline Date: 2024-04-01
+Official Portal: https://www.mudra.org.in / https://www.udyamimitra.in
+
+1. Overview & Purpose
+Pradhan Mantri MUDRA Yojana (PMMY) is a flagship scheme launched by the Government of India to provide collateral-free institutional credit up to ₹20 Lakhs to micro and small non-corporate, non-farm enterprises. It aims to fund the unfunded rural and semi-urban entrepreneurs, such as tailors, artisans, shopkeepers, fruit/vegetable vendors, small manufacturing units, and service providers.
+
+2. Loan Categories and Limits
+Mudra loans are structured into four progressive tiers to match the enterprise growth stage:
+- Shishu Tier: Covers loans up to ₹50,000. Targeted at start-up entrepreneurs, home-based tailors, street vendors, small repair businesses, and cottage units requiring initial capital for tools and working capital.
+- Kishore Tier: Covers loans above ₹50,000 and up to ₹5,00,000. Targeted at established micro-enterprises looking to purchase sewing machines, commercial tools, inventory, or minor equipment.
+- Tarun Tier: Covers loans above ₹5,00,000 and up to ₹10,00,000. Targeted at growing micro-enterprises looking for capital expansion and higher machinery setup.
+- Tarun Plus Tier (Budget 2024 Update): Covers loans from ₹10,00,000 up to ₹20,00,000 for entrepreneurs who have previously taken and successfully repaid loans under the Tarun category.
+
+3. Eligibility for Specific Occupations
+- Can a tailor get a Mudra loan? Yes. Tailoring and garment manufacturing are explicitly recognized eligible micro-enterprise activities under PMMY. A tailor can apply under Shishu (up to ₹50,000 for sewing machines and cloth stock) or Kishore (up to ₹5,00,000 for boutique expansion or specialized stitching/embroidery equipment).
+- Eligible activities: Small manufacturing, processing, preservation, trading, shopkeeping, tailoring, salons, repair workshops, transport vehicles (auto-rickshaw, small delivery e-rickshaw), and allied agricultural activities (poultry, dairy, beekeeping, fisheries) are covered.
+
+4. Collateral & Security
+- As per RBI and Government of India mandates, banks CANNOT demand any collateral security or third-party guarantee for Mudra loans.
+- Loans are backed by the Credit Guarantee Fund for Micro Units (CGFMU).
+
+5. Margin Money (Borrower Contribution)
+- Shishu Loans: Nil (0% margin required).
+- Kishore and Tarun Loans: Up to 15% margin required depending on bank norms.
+
+6. Interest Rates & Repayment Terms
+- Interest rates are linked to bank MCLR/RBLR and generally range between 8.5% to 12% per annum.
+- Repayment period ranges from 3 to 5 years, with an initial moratorium period of 1 to 6 months depending on cash flow.
+- A MUDRA RuPay Debit Card is issued for the working capital cash-credit component to allow withdrawals anytime.
+
+7. Mandatory Documents Required
+- Identity Proof: Aadhaar Card, Voter ID, PAN Card, or Passport.
+- Address Proof: Aadhaar, Electricity Bill, Ration Card, or Gram Panchayat verification.
+- Passport-sized photographs of applicant (2 copies).
+- Quotation or Proforma Invoice of sewing machines, tools, machinery, or raw materials to be purchased.
+- Bank Account Statement of the last 6 months (if existing account).
+- Proof of Category (SC / ST / OBC certificate) for special reporting if applicable.
+- Udyam Registration Certificate (free registration at udyamregistration.gov.in).

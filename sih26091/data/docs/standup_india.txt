@@ -1,0 +1,33 @@
+Document Title: Stand-Up India Scheme Guidelines
+Issuing Authority: Department of Financial Services (DFS), Ministry of Finance, Government of India
+Circular & Guideline Date: 2023-11-20
+Official Portal: https://www.standupmitra.in
+
+1. Scheme Objective
+Stand-Up India facilitates bank loans between ₹10 Lakh and ₹1 Crore to at least one Scheduled Caste (SC) or Scheduled Tribe (ST) borrower and at least one woman borrower per bank branch of scheduled commercial banks.
+
+2. Scope & Nature of Enterprise
+- Focuses strictly on Greenfield enterprises (first-time venture) in manufacturing, services, agri-allied activities, or the trading sector.
+- In case of non-individual enterprises (such as partnerships, LLPs, or private companies), 51% of the shareholding and controlling stake must be held by either an SC/ST or a Woman entrepreneur.
+
+3. Loan Details & Terms
+- Loan Size: Composite loan (inclusive of term loan and working capital) between ₹10 Lakh and ₹1 Crore.
+- Margin Money: Up to 15% of project cost. The margin can be converged with eligible central or state subsidy schemes, but the borrower must bring in at least 10% of the project cost as personal equity.
+- Interest Rate: Lowest applicable rate of the bank for that category, not to exceed (Base Rate / MCLR + 3% + tenor premium).
+- Security: In addition to primary security on assets created, the loan may be secured by collateral or guarantee of Credit Guarantee Scheme for Stand-Up India (CGSSI).
+- Repayment: The loan is repayable in 7 years with a maximum moratorium period of up to 18 months.
+
+4. Eligibility Criteria
+- SC/ST and/or woman entrepreneur, above 18 years of age.
+- Loans under the scheme are available only for greenfield projects (first-time enterprise).
+- The borrower should not be in default to any bank or financial institution.
+
+5. Documents Required
+- Identity Proof: Aadhaar Card, Voter ID, Passport, PAN Card.
+- Address Proof: Voter ID, Electricity bill, Telephone bill, or Aadhaar.
+- Caste Certificate: Valid SC/ST certificate issued by an authorized revenue authority (not applicable for General category women).
+- Enterprise Registration: Partnership deed, Udyam Registration, Certificate of Incorporation if applicable.
+- Project Report: Detailing total cost, machinery list, break-even analysis, financial projections.
+- Bank Account Statements for the last 6 months.
+- Lease deed or title deed of enterprise premises.
+- Pollution Board NOC / Municipal license where relevant.

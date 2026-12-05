@@ -1,0 +1,26 @@
+Document Title: Reserve Bank of India (RBI) Priority Sector Lending & Microfinance Directions
+Issuing Authority: Reserve Bank of India (RBI)
+Master Direction Date: 2024-02-28
+Circular Ref: RBI/FIDD/2023-24/86 & DoR.FIN.REC.95/03.10.038/2023-24
+Official Portal: https://www.rbi.org.in
+
+1. Statutory Priority Sector Targets for Micro-Enterprises
+Under RBI Priority Sector Lending (PSL) Master Directions:
+- All Scheduled Commercial Banks (including foreign banks with 20+ branches) are mandated to achieve a target of 7.5% of Adjusted Net Bank Credit (ANBC) or Credit Equivalent Amount of Off-Balance Sheet Exposure (CEOBE), whichever is higher, for Micro Enterprises.
+- Banks must also allocate 12% of ANBC to Weaker Sections (small and marginal farmers, artisans, SC/ST, women beneficiaries).
+- Regional Rural Banks (RRBs) and Small Finance Banks (SFBs) must allocate 75% of their total credit to Priority Sectors.
+
+2. Strict Collateral Exemption Rule (Section 4.1)
+- Mandatory Rule: Scheduled Commercial Banks and Financial Institutions are prohibited from demanding or obtaining any collateral security or third-party guarantee in the case of loans up to ₹10 Lakhs extended to Micro and Small Enterprises (MSEs).
+- For well-performing MSEs with satisfactory track record, banks are encouraged by RBI to consider increasing the collateral waiver limit up to ₹25 Lakhs.
+
+3. Harmonized Microfinance Regulatory Framework
+- Definition: A microfinance loan is defined as a collateral-free loan given to a household having an annual household income up to ₹3,00,000 (across all rural, semi-urban, and urban areas).
+- Repayment Ceiling: Monthly loan repayment obligations (including principal and interest across all existing formal borrowings) must not exceed 50% of the monthly household income. This prevents borrower over-indebtedness.
+- No Prepayment Penalty: Banks and NBFC-MFIs are strictly prohibited from charging any penalty for early repayment or foreclosure of microfinance loans.
+- Transparent Pricing: Lenders must provide a standardized, one-page Key Fact Statement (KFS) in the borrower’s vernacular language detailing the Annual Percentage Rate (APR), all fees, and repayment schedules.
+- No Coercive Recovery Tactics: Recovery agents are strictly prohibited from contacting borrowers before 9:00 AM or after 6:00 PM, visiting workplaces without consent, or using threatening language.
+
+4. Redressal Mechanism for Entrepreneurs
+- If a bank wrongly insists on collateral for a loan under ₹10 Lakhs or violates microfinance fair practice guidelines, the micro-entrepreneur has the right to file a complaint with the bank's Internal Grievance Redressal Cell.
+- If no resolution is received within 30 days, the borrower can lodge a complaint with the RBI Ombudsman under the Reserve Bank - Integrated Ombudsman Scheme (RB-IOS) online at https://cms.rbi.org.in.

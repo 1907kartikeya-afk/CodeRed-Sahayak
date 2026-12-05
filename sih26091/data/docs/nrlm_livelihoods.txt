@@ -1,0 +1,30 @@
+Document Title: DAY-NRLM (Deendayal Antyodaya Yojana - National Rural Livelihoods Mission)
+Issuing Authority: Ministry of Rural Development (MoRD), Government of India
+Circular & Guideline Date: 2023-12-01
+Official Portal: https://aajeevika.gov.in
+
+1. Mission Objectives
+DAY-NRLM is designed to alleviate rural poverty through building strong institutions for the poor, particularly women Self Help Groups (SHGs) and Village Organizations (VOs), enabling them to access gainful micro-enterprise self-employment, skilled wage employment, and sustainable livelihood avenues.
+
+2. Financial Assistance Modules for SHGs & Micro-Enterprises
+- Revolving Fund (RF): Provided as a one-time grant of ₹20,000 to ₹30,000 per eligible SHG to foster financial discipline and internal loan circulation among members.
+- Community Investment Fund (CIF): Transferred as a corpus fund to Village Organizations (VO) up to ₹1.5 Lakh per SHG to finance members' income-generating livelihood plans (tailoring, food processing, vegetable vending, goat rearing, poultry).
+- Bank Linkage Collateral-Free Loans:
+  * First Dose: Up to ₹1 Lakh to ₹2 Lakhs per SHG (6 times existing corpus).
+  * Subsequent Doses: Can scale up to ₹10 Lakhs to ₹20 Lakhs per group.
+  * As per RBI Master Circular, banks must NOT take any collateral security for loans up to ₹10 Lakhs (and up to ₹20 Lakhs for SHGs).
+
+3. Interest Subvention Scheme
+- All women SHGs availing bank loans are eligible for interest subvention on credit up to ₹3 Lakhs.
+- Loans are provided at an effective 7% per annum interest rate.
+- In 250 identified backward districts, an additional 3% prompt repayment subvention reduces the final borrowing cost to only 4% per annum.
+
+4. Micro-Enterprise Promotion for Rural Women
+- Start-up Village Entrepreneurship Programme (SVEP): Sub-scheme of DAY-NRLM providing handholding, business mentorship, market linkages, and Community Enterprise Fund (CEF) soft loans for rural micro-enterprises (tailoring boutiques, grocery stores, food processing units).
+- Mahila Kisan Sashaktikaran Pariyojana (MKSP): Empowers women farmers in non-timber forest produce, organic cultivation, and allied livestock.
+
+5. Documents Required for SHG Bank Loan
+- Resolution passed in SHG meeting requesting loan and signed by all group members.
+- SHG Panchnama / Grading Report from Panchayat or Block Mission Management Unit.
+- Inter-se Agreement executed by members.
+- SHG Bank Account Passbook and KYC copies (Aadhaar & photos) of SHG office bearers (President, Secretary, Treasurer).

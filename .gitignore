@@ -1,0 +1,9 @@
+.env
+venv/
+**/venv/
+__pycache__/
+*.zip
+.DS_Store
+chroma_db/
+CodeRed_documentation (1)/
+/data/

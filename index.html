@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scheme Advisor -- State Register</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- Makes this installable as an app on phones -->
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#1F3A5C">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Scheme Advisor">
+</head>
+<body>
+
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="eyebrow">Rural Entrepreneur Scheme Advisor</p>
+    <h1>The State Register</h1>
+    <p>Select your state to speak with an advisor trained on official government scheme data for that state. Every answer is grounded in real scheme documents -- if it doesn't know, it says so.</p>
+    <button id="install-btn" class="install-btn">⬇ Install app</button>
+  </div>
+</header>
+
+<main class="register">
+  <div class="register-heading">
+    <h2>All states</h2>
+    <span class="count mono" id="state-count">-- entries</span>
+  </div>
+
+  <div id="entry-grid" class="entry-grid">
+    <p class="loading-note">Loading register...</p>
+  </div>
+</main>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+<script>
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", () => {
+      navigator.serviceWorker.register("sw.js").catch((err) => console.warn("Service worker registration failed:", err));
+    });
+  }
+
+  // Shows a real "Install app" button when the browser says the site is
+  // installable (Chrome/Edge/Android). Safari/iOS don't support this
+  // event -- there, "Add to Home Screen" from the share menu is the
+  // install path instead, which is a browser-level menu, not something
+  // a website can trigger with a button.
+  let deferredInstallPrompt = null;
+  const installBtn = document.getElementById("install-btn");
+
+  window.addEventListener("beforeinstallprompt", (event) => {
+    event.preventDefault();
+    deferredInstallPrompt = event;
+    installBtn.classList.add("visible");
+  });
+
+  installBtn.addEventListener("click", async () => {
+    if (!deferredInstallPrompt) return;
+    deferredInstallPrompt.prompt();
+    await deferredInstallPrompt.userChoice;
+    deferredInstallPrompt = null;
+    installBtn.classList.remove("visible");
+  });
+
+  window.addEventListener("appinstalled", () => {
+    installBtn.classList.remove("visible");
+  });
+</script>
+</body>
+</html>

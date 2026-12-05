@@ -1,0 +1,48 @@
+Document Title: Prime Minister's Employment Generation Programme (PMEGP) Operational Guidelines
+Issuing Authority: Khadi and Village Industries Commission (KVIC), Ministry of MSME, Government of India
+Circular & Guideline Date: 2024-05-15
+Official Portal: https://www.kviconline.gov.in/pmegpeportal/
+
+1. Purpose & Implementing Agencies
+PMEGP is a major credit-linked capital subsidy scheme designed to generate wage employment and sustainable self-employment opportunities for rural and urban youth through the establishment of micro-enterprises in the non-farm sector.
+Implementing agencies include:
+- National Level: Khadi and Village Industries Commission (KVIC).
+- State/District Level: State KVIC Directorates, State Khadi & Village Industries Boards (KVIB), District Industries Centres (DIC), and Coir Board.
+
+2. Maximum Project Cost Eligible
+- Manufacturing Sector: Maximum project cost up to ₹50 Lakhs.
+- Service / Business Sector: Maximum project cost up to ₹20 Lakhs.
+- Note: Balance amount beyond the ceiling can be funded by banks without government subsidy.
+
+3. Subsidy (Margin Money) Matrix & Beneficiary Contribution
+The Government of India provides attractive margin money subsidies based on beneficiary category and project location:
+- General Category:
+  * Urban area: Beneficiary own contribution is 10% of project cost; Government Subsidy is 15%.
+  * Rural area: Beneficiary own contribution is 10% of project cost; Government Subsidy is 25%.
+- Special Category (SC, ST, OBC, Women, Minorities, Ex-servicemen, Differently Abled, Transgenders, NER, Hill & Border Areas):
+  * Urban area: Beneficiary own contribution is 5% of project cost; Government Subsidy is 25%.
+  * Rural area: Beneficiary own contribution is 5% of project cost; Government Subsidy is 35%.
+
+4. Eligibility Criteria
+- Any individual aged 18 years and above. No upper age limit.
+- Education Qualification: Minimum 8th pass is mandatory only if project cost exceeds ₹10 Lakhs in the manufacturing sector or ₹5 Lakhs in the service sector. For projects below these thresholds, no formal education qualification is required.
+- Self Help Groups (SHGs) not availing benefits under any other scheme are also eligible.
+- Existing units or units already availing government subsidies are NOT eligible for first-phase PMEGP.
+- Second Loan for Upgradation: Existing successful PMEGP/MUDRA units can apply for a 2nd loan up to ₹1 Crore for manufacturing and ₹25 Lakhs for service with 15-20% subsidy.
+
+5. Documents Required for PMEGP Application
+The applicant must submit the following documents on the online portal:
+- Detailed Project Report (DPR) detailing project cost, machinery, working capital, and projected cash flow.
+- Aadhaar Card (primary KYC proof).
+- PAN Card.
+- Passport-sized photograph.
+- Proof of Category (Caste Certificate issued by competent authority for SC/ST/OBC/Minority).
+- Special Category Proof (Disability certificate, Ex-serviceman certificate, etc., if applicable).
+- Rural Area Certificate issued by the Gram Panchayat / Block Development Officer (BDO) to claim the higher 25%/35% rural subsidy.
+- Educational Qualification Marksheet / Certificate (8th standard pass proof if project > ₹10L manufacturing or > ₹5L service).
+- EDP (Entrepreneurship Development Programme) Training Certificate (completed online via KVIC e-portal before loan disbursement).
+- Bank Account Passbook or cancelled cheque.
+
+6. Application Procedure
+- 100% online submission via KVIC e-portal. No physical forms or intermediary fees required.
+- Margin money subsidy is kept in a separate Term Deposit Receipt (TDR) for 3 years, after which physical verification is done and subsidy is adjusted against the loan balance.

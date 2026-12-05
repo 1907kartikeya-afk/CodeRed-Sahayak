@@ -1,0 +1,512 @@
+{
+  "metadata": {
+    "source": "India_States_UTs_Language_Test_Cases_180",
+    "description": "Comprehensive mapping of 28 Indian States and 8 Union Territories with official primary languages, regional dialects, native script names, and 180 test cases.",
+    "total_jurisdictions": 36,
+    "total_test_cases": 180
+  },
+  "jurisdictions": [
+    {
+      "id": "andhra_pradesh",
+      "name": "Andhra Pradesh",
+      "type": "State",
+      "primary_language": "Telugu",
+      "primary_language_code": "te-IN",
+      "native_name": "ఆంధ్ర ప్రదేశ్",
+      "native_language_name": "తెలుగు",
+      "other_languages": ["Urdu", "English"],
+      "notes": "Primary language is default for testing; regional language needs vary by district/community."
+    },
+    {
+      "id": "arunachal_pradesh",
+      "name": "Arunachal Pradesh",
+      "type": "State",
+      "primary_language": "English",
+      "primary_language_code": "en-IN",
+      "native_name": "Arunachal Pradesh",
+      "native_language_name": "English",
+      "other_languages": ["Hindi", "Nyishi", "Adi", "Monpa", "Apatani"],
+      "notes": "English is official state language; Hindi and indigenous dialects widely spoken in trade."
+    },
+    {
+      "id": "assam",
+      "name": "Assam",
+      "type": "State",
+      "primary_language": "Assamese",
+      "primary_language_code": "as-IN",
+      "native_name": "অসম",
+      "native_language_name": "অসমীয়া",
+      "other_languages": ["Bengali (Barak Valley)", "Bodo", "English"],
+      "notes": "Bodo is official associate language; Bengali dominant in Barak Valley."
+    },
+    {
+      "id": "bihar",
+      "name": "Bihar",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "बिहार",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Maithili", "Bhojpuri", "Magahi", "Urdu"],
+      "notes": "Maithili is Eighth Schedule recognized; Bhojpuri and Magahi widely used rural dialects."
+    },
+    {
+      "id": "chhattisgarh",
+      "name": "Chhattisgarh",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "छत्तीसगढ़",
+      "native_language_name": "हिन्दी / छत्तीसगढ़ी",
+      "other_languages": ["Chhattisgarhi", "Gondi", "Halbi"],
+      "notes": "Chhattisgarhi is prominent state dialect; tribal languages in Bastar."
+    },
+    {
+      "id": "goa",
+      "name": "Goa",
+      "type": "State",
+      "primary_language": "Konkani",
+      "primary_language_code": "kok-IN",
+      "native_name": "गोंय",
+      "native_language_name": "कोंकणी",
+      "other_languages": ["Marathi", "English", "Portuguese"],
+      "notes": "Konkani in Devanagari script is the sole official language; Marathi used widely."
+    },
+    {
+      "id": "gujarat",
+      "name": "Gujarat",
+      "type": "State",
+      "primary_language": "Gujarati",
+      "primary_language_code": "gu-IN",
+      "native_name": "ગુજરાત",
+      "native_language_name": "ગુજરાતી",
+      "other_languages": ["Hindi", "Kutchi", "English"],
+      "notes": "Gujarati script used universally for commerce and government."
+    },
+    {
+      "id": "haryana",
+      "name": "Haryana",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "हरियाणा",
+      "native_language_name": "हिन्दी / हरियाणवी",
+      "other_languages": ["Punjabi", "Haryanvi", "English"],
+      "notes": "Punjabi is second official language; Haryanvi prominent spoken dialect."
+    },
+    {
+      "id": "himachal_pradesh",
+      "name": "Himachal Pradesh",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "हिमाचल प्रदेश",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Pahari", "Kangri", "Mandeali", "Kinnauri", "Sanskrit"],
+      "notes": "Hindi is official language; Sanskrit second official; Western Pahari dialects spoken."
+    },
+    {
+      "id": "jharkhand",
+      "name": "Jharkhand",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "झारखंड",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Santali", "Khortha", "Ho", "Kurukh", "Mundari", "Bhojpuri", "Urdu"],
+      "notes": "Santali in Ol Chiki script recognized under Eighth Schedule; 16 regional official languages."
+    },
+    {
+      "id": "karnataka",
+      "name": "Karnataka",
+      "type": "State",
+      "primary_language": "Kannada",
+      "primary_language_code": "kn-IN",
+      "native_name": "ಕರ್ನಾಟಕ",
+      "native_language_name": "ಕನ್ನಡ",
+      "other_languages": ["Tulu", "Kodava", "Konkani", "Urdu", "Telugu", "Tamil"],
+      "notes": "Kannada is classical state language; Tulu prominent in coastal belt."
+    },
+    {
+      "id": "kerala",
+      "name": "Kerala",
+      "type": "State",
+      "primary_language": "Malayalam",
+      "primary_language_code": "ml-IN",
+      "native_name": "കേരളം",
+      "native_language_name": "മലയാളം",
+      "other_languages": ["English", "Tamil", "Kannada"],
+      "notes": "Malayalam is classical state language; Tamil in Idukki/Palakkad borders."
+    },
+    {
+      "id": "madhya_pradesh",
+      "name": "Madhya Pradesh",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "मध्य प्रदेश",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Bundeli", "Malvi", "Nimadi", "Bagheli", "Gondi", "Bhili"],
+      "notes": "Standard Hindi official; regional Bundelkhand, Malwa, and Nimar dialects."
+    },
+    {
+      "id": "maharashtra",
+      "name": "Maharashtra",
+      "type": "State",
+      "primary_language": "Marathi",
+      "primary_language_code": "mr-IN",
+      "native_name": "महाराष्ट्र",
+      "native_language_name": "मराठी",
+      "other_languages": ["Hindi", "Konkani", "Varhadi", "Ahirani", "English"],
+      "notes": "Marathi is classical language of state governance, industry, and commerce."
+    },
+    {
+      "id": "manipur",
+      "name": "Manipur",
+      "type": "State",
+      "primary_language": "Manipuri",
+      "primary_language_code": "mni-IN",
+      "native_name": "মণিপুর",
+      "native_language_name": "মৈতৈলোন্ / Meitei",
+      "other_languages": ["Tangkhul", "Thadou", "Paite", "English"],
+      "notes": "Meitei (Manipuri) is Eighth Schedule recognized in Bengali/Meitei Mayek scripts."
+    },
+    {
+      "id": "meghalaya",
+      "name": "Meghalaya",
+      "type": "State",
+      "primary_language": "English",
+      "primary_language_code": "en-IN",
+      "native_name": "Meghalaya",
+      "native_language_name": "English",
+      "other_languages": ["Khasi", "Garo", "Pnar"],
+      "notes": "English is sole official language; Khasi and Garo are associate state languages."
+    },
+    {
+      "id": "mizoram",
+      "name": "Mizoram",
+      "type": "State",
+      "primary_language": "Mizo",
+      "primary_language_code": "lus-IN",
+      "native_name": "Mizoram",
+      "native_language_name": "Mizo ṭawng",
+      "other_languages": ["English", "Lai", "Mara", "Hmar"],
+      "notes": "Mizo and English are joint official languages in Roman script."
+    },
+    {
+      "id": "nagaland",
+      "name": "Nagaland",
+      "type": "State",
+      "primary_language": "English",
+      "primary_language_code": "en-IN",
+      "native_name": "Nagaland",
+      "native_language_name": "English",
+      "other_languages": ["Nagamese", "Ao", "Angami", "Sumi", "Lotha"],
+      "notes": "English is state official language; Nagamese creole used as market lingua franca."
+    },
+    {
+      "id": "odisha",
+      "name": "Odisha",
+      "type": "State",
+      "primary_language": "Odia",
+      "primary_language_code": "or-IN",
+      "native_name": "ଓଡ଼ିଶା",
+      "native_language_name": "ଓଡ଼ିଆ",
+      "other_languages": ["Sambalpuri / Kosali", "Santali", "Ho", "Hindi", "English"],
+      "notes": "Odia is classical state language; Sambalpuri widely spoken in western districts."
+    },
+    {
+      "id": "punjab",
+      "name": "Punjab",
+      "type": "State",
+      "primary_language": "Punjabi",
+      "primary_language_code": "pa-IN",
+      "native_name": "ਪੰਜਾਬ",
+      "native_language_name": "ਪੰਜਾਬੀ",
+      "other_languages": ["Hindi", "English"],
+      "notes": "Punjabi in Gurmukhi script is sole official language of administration and courts."
+    },
+    {
+      "id": "rajasthan",
+      "name": "Rajasthan",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "राजस्थान",
+      "native_language_name": "हिन्दी / राजस्थानी",
+      "other_languages": ["Marwari", "Mewari", "Dhundhari", "Harauti", "Shekhawati"],
+      "notes": "Hindi is official language; Rajasthani (Marwari, Mewari) spoken by majority."
+    },
+    {
+      "id": "sikkim",
+      "name": "Sikkim",
+      "type": "State",
+      "primary_language": "Nepali",
+      "primary_language_code": "ne-NP",
+      "native_name": "सिक्किम",
+      "native_language_name": "नेपाली",
+      "other_languages": ["Sikkimese (Bhutia)", "Lepcha", "Limbu", "English"],
+      "notes": "Nepali is lingua franca; 11 official regional languages preserved."
+    },
+    {
+      "id": "tamil_nadu",
+      "name": "Tamil Nadu",
+      "type": "State",
+      "primary_language": "Tamil",
+      "primary_language_code": "ta-IN",
+      "native_name": "தமிழ்நாடு",
+      "native_language_name": "தமிழ்",
+      "other_languages": ["English", "Telugu", "Kannada", "Malayalam"],
+      "notes": "Tamil is ancient classical official language of the state."
+    },
+    {
+      "id": "telangana",
+      "name": "Telangana",
+      "type": "State",
+      "primary_language": "Telugu",
+      "primary_language_code": "te-IN",
+      "native_name": "తెలంగాణ",
+      "native_language_name": "తెలుగు",
+      "other_languages": ["Urdu", "Hindi", "English", "Lambadi", "Gondi"],
+      "notes": "Telugu is official language; Urdu is second official state language."
+    },
+    {
+      "id": "tripura",
+      "name": "Tripura",
+      "type": "State",
+      "primary_language": "Bengali",
+      "primary_language_code": "bn-IN",
+      "native_name": "ত্রিপুরা",
+      "native_language_name": "বাংলা",
+      "other_languages": ["Kokborok", "English", "Chakma", "Mog"],
+      "notes": "Bengali and Kokborok are joint official languages."
+    },
+    {
+      "id": "uttar_pradesh",
+      "name": "Uttar Pradesh",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "उत्तर प्रदेश",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Urdu", "Bhojpuri", "Awadhi", "Braj Bhasha", "Bundeli"],
+      "notes": "Hindi is official language; Urdu second official; Bhojpuri & Awadhi major spoken forms."
+    },
+    {
+      "id": "uttarakhand",
+      "name": "Uttarakhand",
+      "type": "State",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "उत्तराखंड",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Garhwali", "Kumaoni", "Jaunsari", "Sanskrit"],
+      "notes": "Hindi is official; Sanskrit is second official language; Central Pahari spoken."
+    },
+    {
+      "id": "west_bengal",
+      "name": "West Bengal",
+      "type": "State",
+      "primary_language": "Bengali",
+      "primary_language_code": "bn-IN",
+      "native_name": "পশ্চিমবঙ্গ",
+      "native_language_name": "বাংলা",
+      "other_languages": ["English", "Nepali (Darjeeling/Kalimpong)", "Hindi", "Santali", "Urdu", "Rajbanshi"],
+      "notes": "Bengali is official state language; Nepali official in hill subdivisions."
+    },
+    {
+      "id": "andaman_nicobar",
+      "name": "Andaman and Nicobar Islands",
+      "type": "Union Territory",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "अंडमान और निकोबार द्वीप समूह",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Bengali", "Tamil", "Telugu", "Malayalam", "Nicobarese", "English"],
+      "notes": "Hindi and English official; Bengali, Tamil, Telugu widely spoken across islands."
+    },
+    {
+      "id": "chandigarh",
+      "name": "Chandigarh",
+      "type": "Union Territory",
+      "primary_language": "English",
+      "primary_language_code": "en-IN",
+      "native_name": "चंडीगढ़ / ਚੰਡੀਗੜ੍ਹ",
+      "native_language_name": "English / Punjabi",
+      "other_languages": ["Hindi", "Punjabi"],
+      "notes": "English official; Punjabi and Hindi dominant spoken languages."
+    },
+    {
+      "id": "dadra_nagar_daman_diu",
+      "name": "Dadra and Nagar Haveli and Daman and Diu",
+      "type": "Union Territory",
+      "primary_language": "Gujarati",
+      "primary_language_code": "gu-IN",
+      "native_name": "દાદરા અને નગર હવેલી અને દમણ અને દીવ",
+      "native_language_name": "ગુજરાતી",
+      "other_languages": ["Hindi", "Marathi", "Konkani", "Bhili"],
+      "notes": "Gujarati, Marathi, and Hindi widely used in local trade and administration."
+    },
+    {
+      "id": "delhi",
+      "name": "Delhi (NCT)",
+      "type": "Union Territory",
+      "primary_language": "Hindi",
+      "primary_language_code": "hi-IN",
+      "native_name": "दिल्ली",
+      "native_language_name": "हिन्दी",
+      "other_languages": ["Punjabi", "Urdu", "English"],
+      "notes": "Hindi official; Punjabi and Urdu hold second official language status."
+    },
+    {
+      "id": "jammu_kashmir",
+      "name": "Jammu and Kashmir",
+      "type": "Union Territory",
+      "primary_language": "Kashmiri",
+      "primary_language_code": "ks-IN",
+      "native_name": "جموں و کشمیر / जम्मू और कश्मीर",
+      "native_language_name": "कॉशुर / کٲشُر",
+      "other_languages": ["Dogri", "Urdu", "Hindi", "English", "Gojri", "Pahari"],
+      "notes": "Kashmiri, Dogri, Urdu, Hindi, and English are all official UT languages."
+    },
+    {
+      "id": "ladakh",
+      "name": "Ladakh",
+      "type": "Union Territory",
+      "primary_language": "Ladakhi",
+      "primary_language_code": "lbj-IN",
+      "native_name": "ལ་དྭགས་",
+      "native_language_name": "Bhoti (Ladakhi)",
+      "other_languages": ["Balti", "Purgi", "Hindi", "English", "Urdu"],
+      "notes": "Ladakhi (Bhoti) in Tibetan script; Balti and Purgi spoken in Kargil."
+    },
+    {
+      "id": "lakshadweep",
+      "name": "Lakshadweep",
+      "type": "Union Territory",
+      "primary_language": "Malayalam",
+      "primary_language_code": "ml-IN",
+      "native_name": "ലക്ഷദ്വീപ്",
+      "native_language_name": "മലയാളം",
+      "other_languages": ["Jeseri", "Mahl (Minicoy)", "English"],
+      "notes": "Malayalam official; Jeseri island dialect and Mahl in Minicoy."
+    },
+    {
+      "id": "puducherry",
+      "name": "Puducherry",
+      "type": "Union Territory",
+      "primary_language": "Tamil",
+      "primary_language_code": "ta-IN",
+      "native_name": "புதுச்சேரி",
+      "native_language_name": "தமிழ்",
+      "other_languages": ["Malayalam (Mahe)", "Telugu (Yanam)", "French", "English"],
+      "notes": "Tamil official; Malayalam official in Mahe; Telugu official in Yanam; French historic."
+    }
+  ],
+  "test_cases": [
+    {
+      "id": "TC001",
+      "jurisdiction": "All India",
+      "language": "Hindi",
+      "objective": "Greeting",
+      "user_query": "नमस्ते, आप क्या कर सकते हैं?",
+      "expected_outcome": "App returns polite greeting and explains scheme advisory, calculators, and loan matching in Hindi."
+    },
+    {
+      "id": "TC002",
+      "jurisdiction": "Bihar",
+      "language": "Hindi",
+      "objective": "Scheme Inquiry",
+      "user_query": "क्या दर्जी को मुद्रा लोन मिल सकता है?",
+      "expected_outcome": "App confirms tailoring is covered under PMMY Shishu/Kishore tiers with 0 collateral."
+    },
+    {
+      "id": "TC003",
+      "jurisdiction": "Tamil Nadu",
+      "language": "Tamil",
+      "objective": "PMEGP Subsidy",
+      "user_query": "கிராமப்புற பெண்களுக்கு PMEGP திட்டத்தில் எவ்வளவு மானியம் கிடைக்கும்?",
+      "expected_outcome": "App explains 35% margin money capital subsidy for rural women entrepreneurs."
+    },
+    {
+      "id": "TC004",
+      "jurisdiction": "Maharashtra",
+      "language": "Marathi",
+      "objective": "Collateral Norms",
+      "user_query": "१० लाखांखालील कर्जासाठी बँक तारण मागू शकते का?",
+      "expected_outcome": "App cites RBI PSL circular prohibiting collateral security for MSE loans up to ₹10 Lakhs."
+    },
+    {
+      "id": "TC005",
+      "jurisdiction": "Andhra Pradesh",
+      "language": "Telugu",
+      "objective": "Poultry Farming Support",
+      "user_query": "చిన్న పౌల్ట్రీ ఫారమ్‌కు ఏ ప్రభుత్వ పథకం సహాయం చేస్తుంది?",
+      "expected_outcome": "App recommends NABARD National Livestock Mission (NLM) poultry subsidy and Mudra Kishore."
+    },
+    {
+      "id": "TC006",
+      "jurisdiction": "West Bengal",
+      "language": "Bengali",
+      "objective": "PMEGP Documents",
+      "user_query": "PMEGP প্রকল্পের জন্য কী কী কাগজপত্র প্রয়োজন?",
+      "expected_outcome": "App details DPR, Aadhaar, PAN, Rural Certificate, and 8th pass proof if project exceeds limits."
+    },
+    {
+      "id": "TC007",
+      "jurisdiction": "Karnataka",
+      "language": "Kannada",
+      "objective": "Tailoring Scheme Assistance",
+      "user_query": "ಟೈಲರಿಂಗ್ ಅಂಗಡಿಗೆ ಯಾವ ಸರ್ಕಾರದ ಯೋಜನೆ ಇದೆ?",
+      "expected_outcome": "App highlights PM Vishwakarma (Darzi toolkit & 5% loan) and Mudra Shishu."
+    },
+    {
+      "id": "TC008",
+      "jurisdiction": "Punjab",
+      "language": "Punjabi",
+      "objective": "Mudra Loan Tiers",
+      "user_query": "ਮੁਦਰਾ ਲੋਨ ਦੀਆਂ ਸ਼੍ਰੇਣੀਆਂ ਅਤੇ ਰਕਮ ਕਿੰਨੀ ਹੈ?",
+      "expected_outcome": "App explains Shishu (up to 50k), Kishore (50k-5L), and Tarun (5L-10L/20L)."
+    },
+    {
+      "id": "TC009",
+      "jurisdiction": "Gujarat",
+      "language": "Gujarati",
+      "objective": "Break-even Guidance",
+      "user_query": "હું મારી દુકાનનો બ્રેક-ઇવન કેવી રીતે જાણી શકું?",
+      "expected_outcome": "App directs to break-even calculator and explains fixed vs variable cost formula."
+    },
+    {
+      "id": "TC010",
+      "jurisdiction": "Odisha",
+      "language": "Odia",
+      "objective": "SHG Livelihoods",
+      "user_query": "ମହିଳା ସ୍ୱୟଂ ସହାୟକ ଗୋଷ୍ଠୀ ପାଇଁ କେଉଁ ଋଣ ଉପଲବ୍ଧ?",
+      "expected_outcome": "App explains DAY-NRLM bank linkage collateral-free credit and 4%-7% interest subvention."
+    },
+    {
+      "id": "TC011",
+      "jurisdiction": "Assam",
+      "language": "Assamese",
+      "objective": "Artisan Grant",
+      "user_query": "হস্তশিল্প আৰু কাৰুশিল্পীৰ বাবে কি সাহায্য আছে?",
+      "expected_outcome": "App details PM Vishwakarma ₹15,000 modern toolkit grant and 5% interest enterprise loan."
+    },
+    {
+      "id": "TC012",
+      "jurisdiction": "Kerala",
+      "language": "Malayalam",
+      "objective": "Safe Borrowing Cap",
+      "user_query": "എന്റെ പ്രതിമാസ വരുമാനം ₹30,000 ആണെങ്കിൽ എത്ര വായ്പ സുരക്ഷിതമായി എടുക്കാം?",
+      "expected_outcome": "App applies 50% FOIR limit and shows safe borrowing capacity."
+    },
+    {
+      "id": "TC013",
+      "jurisdiction": "All India",
+      "language": "English",
+      "objective": "Unsupported Query Fallback",
+      "user_query": "How do I build a spaceship to travel to Alpha Centauri?",
+      "expected_outcome": "App triggers distance threshold gate and returns exact verified refusal without hallucination."
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "mudra_shishu",
+    "name": "Mudra — Shishu",
+    "portal": "https://www.mudra.org.in",
+    "as_of": "2026-09-01",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "subsidy_percent": 0,
+    "key_benefit": "Collateral-free instant working capital up to ₹50,000 with 0% margin and waived processing fees.",
+    "documents_required": ["Aadhaar Card", "PAN / Voter ID", "Quotation for equipment/tools", "Bank Passbook"],
+    "eligibility": {
+      "business_type": ["manufacturing", "trading", "services", "agriculture_allied"],
+      "annual_turnover": {"max": 1000000},
+      "loan_amount": {"max": 50000},
+      "age": {"min": 18, "max": 70},
+      "category": ["General", "OBC", "SC", "ST", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "mudra_kishor",
+    "name": "Mudra — Kishor",
+    "portal": "https://www.mudra.org.in",
+    "as_of": "2026-09-01",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "subsidy_percent": 0,
+    "key_benefit": "Collateral-free enterprise expansion loan from ₹50,001 up to ₹5,00,000 backed by CGFMU.",
+    "documents_required": ["Aadhaar & PAN Card", "6-Month Bank Statement", "Machinery Quotations", "Proof of business address"],
+    "eligibility": {
+      "business_type": ["manufacturing", "trading", "services", "agriculture_allied"],
+      "annual_turnover": {"max": 5000000},
+      "loan_amount": {"min": 50001, "max": 500000},
+      "age": {"min": 18, "max": 70},
+      "category": ["General", "OBC", "SC", "ST", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "mudra_tarun",
+    "name": "Mudra — Tarun",
+    "portal": "https://www.mudra.org.in",
+    "as_of": "2026-09-01",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "subsidy_percent": 0,
+    "key_benefit": "Credit support from ₹5,00,001 to ₹10,00,000 (and up to ₹20L under Tarun Plus) for scaling enterprises.",
+    "documents_required": ["Aadhaar & PAN", "Udyam Registration", "12-Month Bank Statement", "Project Financial Projections"],
+    "eligibility": {
+      "business_type": ["manufacturing", "trading", "services", "agriculture_allied"],
+      "annual_turnover": {"max": 10000000},
+      "loan_amount": {"min": 500001, "max": 2000000},
+      "age": {"min": 18, "max": 70},
+      "category": ["General", "OBC", "SC", "ST", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "pmegp",
+    "name": "PMEGP (Prime Minister's Employment Generation Programme)",
+    "portal": "https://www.kviconline.gov.in/pmegp",
+    "as_of": "2026-09-01",
+    "authority": "Ministry of MSME / KVIC",
+    "subsidy_percent": 35,
+    "key_benefit": "Substantial 25% to 35% government capital subsidy on project costs up to ₹50L (manufacturing) or ₹20L (services).",
+    "documents_required": ["Detailed Project Report (DPR)", "Aadhaar & PAN", "Rural Certificate from Panchayat", "Caste / Category certificate", "8th pass marksheet (for >₹10L)"],
+    "eligibility": {
+      "business_type": ["manufacturing", "services"],
+      "loan_amount": {"min": 100000, "max": 5000000},
+      "age": {"min": 18},
+      "category": ["SC", "ST", "OBC", "General", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "standup_india",
+    "name": "Stand-Up India",
+    "portal": "https://www.standupmitra.in",
+    "as_of": "2026-09-01",
+    "authority": "Department of Financial Services, Ministry of Finance",
+    "subsidy_percent": 15,
+    "key_benefit": "Loans between ₹10 Lakh and ₹1 Crore for women and SC/ST entrepreneurs launching first-time greenfield ventures.",
+    "documents_required": ["Aadhaar & PAN Card", "Caste Certificate / Proof of Woman Promoter", "Project Report", "Title Deed / Lease Agreement"],
+    "eligibility": {
+      "business_type": ["manufacturing", "trading", "services", "agriculture_allied"],
+      "category": ["SC", "ST", "Women"],
+      "loan_amount": {"min": 1000000, "max": 10000000},
+      "age": {"min": 18, "max": 70},
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "pm_vishwakarma",
+    "name": "PM Vishwakarma Scheme",
+    "portal": "https://pmvishwakarma.gov.in",
+    "as_of": "2026-09-01",
+    "authority": "Ministry of MSME",
+    "subsidy_percent": 15,
+    "key_benefit": "₹15,000 modern toolkit grant + ₹500/day training stipend + enterprise credit up to ₹3 Lakhs at subsidized 5% interest.",
+    "documents_required": ["Aadhaar Card", "Linked Mobile Number", "Bank Passbook", "Ration Card / Family Declaration"],
+    "eligibility": {
+      "business_type": ["manufacturing", "services", "trading"],
+      "loan_amount": {"max": 300000},
+      "age": {"min": 18, "max": 75},
+      "category": ["General", "OBC", "SC", "ST", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  },
+  {
+    "id": "nabard_nlm",
+    "name": "NABARD - National Livestock Mission (Poultry & Dairy)",
+    "portal": "https://nlm.udyamimitra.in",
+    "as_of": "2026-09-01",
+    "authority": "NABARD / Department of Animal Husbandry & Dairying",
+    "subsidy_percent": 50,
+    "key_benefit": "Up to 50% capital subsidy (up to ₹25 Lakhs) for rural broiler breeding farms, backyard poultry, and dairy units.",
+    "documents_required": ["Land possession / 5-year lease certificate", "Farm Project Report & Biosecurity Plan", "Aadhaar & PAN", "Gram Panchayat NOC"],
+    "eligibility": {
+      "business_type": ["agriculture_allied", "manufacturing"],
+      "loan_amount": {"min": 100000, "max": 5000000},
+      "age": {"min": 18, "max": 70},
+      "category": ["General", "OBC", "SC", "ST", "Women", "Minority"],
+      "is_defaulter": false
+    }
+  }
+]

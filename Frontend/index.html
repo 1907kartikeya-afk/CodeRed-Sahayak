@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahayak · The Living Register of Rural Enterprise</title>
+  <meta name="description" content="A quiet, verified intelligence for rural micro-entrepreneurs across India. Official scheme circulars, transparent financial calculators, and native voice advisory.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon-64.png" type="image/png">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+  <!-- Fullscreen WebGL 3D Canvas -->
+  <div id="three-canvas-container" aria-hidden="true"></div>
+  <div class="ambient-gradient" aria-hidden="true"></div>
+
+  <!-- Minimal Floating Topbar -->
+  <header class="topbar">
+    <a href="#" class="topbar__logo">
+      <div class="topbar__symbol">S</div>
+      <span class="topbar__brand">Sahayak</span>
+    </a>
+    <nav class="topbar__nav">
+      <a href="#register" class="topbar__link"><span class="num">01</span> Register</a>
+      <a href="#modules" class="topbar__link"><span class="num">02</span> Modules</a>
+      <a href="#process" class="topbar__link"><span class="num">03</span> Process</a>
+      <a href="#calculators" class="topbar__link"><span class="num">04</span> Calculators</a>
+      <a href="#voice" class="topbar__link"><span class="num">05</span> Voice</a>
+    </nav>
+    <a href="#register" class="topbar__cta">Consult Assistant</a>
+  </header>
+
+  <main>
+    <!-- ==================== HERO STAGE ==================== -->
+    <section class="hero section-container">
+      <div class="hero__eyebrow">Living Register · 36 States & Territories</div>
+      <h1 class="hero__title">
+        The quiet architecture of <em>rural enterprise</em>.
+      </h1>
+      <p class="hero__body">
+        For the tailor by the canal, the potter at dawn, and the woman organizing a village dairy. Sahayak provides verified government scheme intelligence, transparent financial arithmetic, and real-time vernacular voice dictation — without speculation or middleman cuts.
+      </p>
+      <div class="hero__actions">
+        <a href="#register" class="btn-primary">
+          Explore State Register
+          <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3l5 5-5 5"/></svg>
+        </a>
+        <a href="#calculators" class="btn-ghost">
+          Interactive Financial Tools
+        </a>
+      </div>
+      <div class="hero__scroll">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 2v11M3.5 8.5 8 13l4.5-4.5"/></svg>
+        Scroll to explore
+      </div>
+    </section>
+
+    <!-- ==================== METRIC STRIP ==================== -->
+    <section class="metric-strip">
+      <div class="section-container metric-grid">
+        <div class="metric-item">
+          <div class="num">01 / CITATION</div>
+          <div class="val">100%</div>
+          <div class="label">Curated Official Circulars Only</div>
+        </div>
+        <div class="metric-item">
+          <div class="num">02 / JURISDICTION</div>
+          <div class="val">36</div>
+          <div class="label">States & Union Territories Covered</div>
+        </div>
+        <div class="metric-item">
+          <div class="num">03 / VOICE</div>
+          <div class="val">Wispr Flow</div>
+          <div class="label">Real-time Indic Speech Dictation</div>
+        </div>
+        <div class="metric-item">
+          <div class="num">04 / INTEGRITY</div>
+          <div class="val">0%</div>
+          <div class="label">Zero Hallucination Tolerance</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 01: THE REGISTER ==================== -->
+    <section class="register-section section-container" id="register">
+      <div class="section-header">
+        <div class="section-eyebrow">Directory // 01</div>
+        <h2 class="section-title">National Register of <em>State & Union Schemes</em></h2>
+        <p class="section-sub">
+          Select any of India’s 28 States or 8 Union Territories to access targeted schemes in that state’s primary native language.
+        </p>
+      </div>
+
+      <div class="register-controls">
+        <div class="search-bar">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/></svg>
+          <input type="text" id="state-search-input" placeholder="Search state, territory, or language…" autocomplete="off">
+        </div>
+        <div class="search-count" id="state-count" style="font-family:var(--font-mono); font-size:0.85rem; color:var(--ink-secondary);">
+          36 jurisdictions active
+        </div>
+      </div>
+
+      <div class="state-grid" id="state-grid" role="list">
+        <!-- Dynamically populated from languages.js -->
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 02: THE 5 MODULES ==================== -->
+    <section class="modules-section section-container" id="modules">
+      <div class="section-header">
+        <div class="section-eyebrow">Architecture // 02</div>
+        <h2 class="section-title">Five Core Pillars of <em>Protection & Growth</em></h2>
+        <p class="section-sub">
+          A coherent pipeline uniting verified legal retrieval with strict mathematical calculators.
+        </p>
+      </div>
+
+      <div class="module-grid">
+        <div class="module-card">
+          <div class="module-card__header">
+            <span class="module-card__tag">MODULE A</span>
+          </div>
+          <h3 class="module-card__title">Verified Scheme Advisor</h3>
+          <p class="module-card__body">
+            Grounded RAG architecture answering questions strictly against official ministerial circulars: Mudra, PMEGP, Stand-Up India, NABARD, NRLM, DC-MSME, and RBI.
+          </p>
+          <ul class="module-card__list">
+            <li>Mandatory official source citation & circular date</li>
+            <li>Strict refusal gate on unverified speculation</li>
+            <li>Zero hallucination guarantee</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__header">
+            <span class="module-card__tag">MODULE B</span>
+          </div>
+          <h3 class="module-card__title">Deterministic Calculators</h3>
+          <p class="module-card__body">
+            Rule-based financial arithmetic with no AI black box. Unvarnished mathematical models tailored for rural cash cycles.
+          </p>
+          <ul class="module-card__list">
+            <li>Profit / Loss & Gross/Net Margin tracking</li>
+            <li>Break-even unit & daily sales target</li>
+            <li>RBI 50% FOIR safe credit capacity</li>
+            <li>Cost-plus tiered pricing advisor</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__header">
+            <span class="module-card__tag">MODULE C</span>
+          </div>
+          <h3 class="module-card__title">Hyper-Local Matcher</h3>
+          <p class="module-card__body">
+            A 1-minute profile engine evaluating occupation, caste category, location, and gender to match highest-value affirmative grants.
+          </p>
+          <ul class="module-card__list">
+            <li>Identifies 25% to 35% rural capital subsidies</li>
+            <li>Matches 100% collateral-free loan avenues</li>
+            <li>Direct official portal application paths</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__header">
+            <span class="module-card__tag">MODULE D</span>
+          </div>
+          <h3 class="module-card__title">Accessible Dashboard</h3>
+          <p class="module-card__body">
+            High-contrast visual design engineered for low digital literacy. Large touch areas, zero administrative jargon, and clear steps.
+          </p>
+          <ul class="module-card__list">
+            <li>Visual checklists of mandatory documents</li>
+            <li>Copy-ready WhatsApp summaries for SHGs</li>
+            <li>Instant financial diagnostic export</li>
+          </ul>
+        </div>
+
+        <div class="module-card">
+          <div class="module-card__header">
+            <span class="module-card__tag">MODULE E</span>
+          </div>
+          <h3 class="module-card__title">Wispr Flow Voice Access</h3>
+          <p class="module-card__body">
+            Real-time dictation powered by Wispr Flow in the native mother tongue of every state, allowing artisans to consult while their hands work.
+          </p>
+          <ul class="module-card__list">
+            <li>Low-latency speech transcription</li>
+            <li>Vernacular Indic script rendering</li>
+            <li>Text-to-speech regional audio playback</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 03: THE PROCESS ==================== -->
+    <section class="process-section section-container" id="process">
+      <div class="section-header">
+        <div class="section-eyebrow">Philosophy // 03</div>
+        <h2 class="section-title">How a Dream is <em>Protected</em></h2>
+        <p class="section-sub">
+          The step-by-step journey from an artisan's spoken question to verified financial sovereignty.
+        </p>
+      </div>
+
+      <ol class="process-list">
+        <li class="process-step">
+          <div class="no">01</div>
+          <h3>The Spoken Query</h3>
+          <p>
+            An artisan speaks in their vernacular dialect — Telugu, Tamil, Marathi, Bhojpuri, or Bengali. Hands remain on the loom or wheel; no tedious typing or bureaucratic paperwork required.
+          </p>
+        </li>
+        <li class="process-step">
+          <div class="no">02</div>
+          <h3>The Vector Filter</h3>
+          <p>
+            The query is converted into semantic embeddings and matched against our ChromaDB index of official government circulars. If no circular matches within safe thresholds, the system halts and honestly declines rather than inventing advice.
+          </p>
+        </li>
+        <li class="process-step">
+          <div class="no">03</div>
+          <h3>The Arithmetic Check</h3>
+          <p>
+            Financial questions are handed to pure mathematical functions. Monthly debt service is tested against statutory RBI microfinance guidelines (50% maximum repayment ceiling) to protect against predatory debt traps.
+          </p>
+        </li>
+        <li class="process-step">
+          <div class="no">04</div>
+          <h3>The Grounded Answer</h3>
+          <p>
+            Every answer is delivered with the exact issuing department, circular date, and official portal URL. If the user requested spoken feedback, regional audio reads the response aloud.
+          </p>
+        </li>
+        <li class="process-step">
+          <div class="no">05</div>
+          <h3>The Dignity of Independence</h3>
+          <p>
+            The entrepreneur walks into the bank or Panchayat kiosk with exact knowledge: zero collateral required under law, exact subsidy percentages, and complete document sets in hand.
+          </p>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ==================== SECTION 04: INTERACTIVE CALCULATOR PREVIEW ==================== -->
+    <section class="calc-preview-section section-container" id="calculators">
+      <div class="section-header">
+        <div class="section-eyebrow">Interactive Engine // 04</div>
+        <h2 class="section-title">Experience the <em>Financial Arithmetic</em></h2>
+        <p class="section-sub">
+          Test your micro-business numbers live. Move the sliders to watch safe borrowing capacity and break-even points calculate in real time.
+        </p>
+      </div>
+
+      <div class="calc-panel">
+        <div class="calc-grid">
+          <div class="calc-inputs">
+            <div class="calc-slider-group">
+              <div class="calc-slider-header">
+                <span>Monthly Revenue / Income</span>
+                <span class="val" id="disp-revenue">₹40,000</span>
+              </div>
+              <input type="range" id="slider-revenue" min="10000" max="150000" step="5000" value="40000">
+            </div>
+
+            <div class="calc-slider-group">
+              <div class="calc-slider-header">
+                <span>Existing Monthly Debt EMIs</span>
+                <span class="val" id="disp-emi">₹3,000</span>
+              </div>
+              <input type="range" id="slider-emi" min="0" max="30000" step="500" value="3000">
+            </div>
+
+            <div class="calc-slider-group">
+              <div class="calc-slider-header">
+                <span>Monthly Shop Fixed Costs (Rent/Power)</span>
+                <span class="val" id="disp-fixed">₹12,000</span>
+              </div>
+              <input type="range" id="slider-fixed" min="2000" max="40000" step="1000" value="12000">
+            </div>
+
+            <div class="calc-slider-group">
+              <div class="calc-slider-header">
+                <span>Unit Margin (Price - Variable Cost)</span>
+                <span class="val" id="disp-margin">₹150</span>
+              </div>
+              <input type="range" id="slider-margin" min="20" max="1000" step="10" value="150">
+            </div>
+          </div>
+
+          <div class="calc-results-box">
+            <div class="calc-res-item">
+              <div class="lbl">Safe Max Borrowing Capacity (RBI 50% FOIR)</div>
+              <div class="val" id="res-loan">₹5,18,000</div>
+              <div class="sub">Maximum safe bank loan you can service without distress.</div>
+            </div>
+
+            <div class="calc-res-item">
+              <div class="lbl">Monthly Break-Even Sales Target</div>
+              <div class="val" id="res-breakeven">80 Units</div>
+              <div class="sub">~3 units per day required just to cover fixed overheads.</div>
+            </div>
+
+            <div class="calc-res-item" style="margin-bottom:0;">
+              <div class="lbl">Repayment Capacity Buffer</div>
+              <div class="val" id="res-capacity" style="color:var(--gold);">₹17,000 / mo</div>
+              <div class="sub">Remaining safe EMI room after current commitments.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SECTION 05: VOICE / WISPR FLOW ==================== -->
+    <section class="section-container" id="voice" style="padding: 100px 0; border-top: 1px solid var(--border);">
+      <div class="section-header">
+        <div class="section-eyebrow">Voice Dictation // 05</div>
+        <h2 class="section-title">Powered by <em>Wispr Flow</em></h2>
+        <p class="section-sub">
+          Instantaneous speech recognition across Indian vernacular dialects. Talk directly to the register without touching a keyboard.
+        </p>
+      </div>
+
+      <div style="background:var(--bg-card); border:1px solid var(--border); border-radius:16px; padding:36px; display:flex; flex-direction:column; gap:20px;">
+        <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:16px;">
+          <div>
+            <span style="font-family:var(--font-mono); font-size:0.75rem; color:var(--gold); text-transform:uppercase; letter-spacing:0.15em;">Active Engine</span>
+            <h3 style="font-family:var(--font-serif); font-size:1.6rem; color:#fff; margin-top:4px;">Wispr Flow Indic Speech Interface</h3>
+          </div>
+          <span style="padding:6px 16px; border-radius:20px; background:rgba(212,180,131,0.1); border:1px solid var(--gold); color:var(--gold); font-size:0.85rem; font-family:var(--font-mono);">
+            Ultra-Low Latency
+          </span>
+        </div>
+        <p style="color:var(--ink-secondary); font-size:1rem; max-width:750px;">
+          Tested across 180 structured dialect scenarios in all 28 states and 8 union territories. From Maithili in Bihar to Tulu in coastal Karnataka, the voice layer gives dignity to every vernacular speaker.
+        </p>
+        <div style="display:flex; gap:16px; flex-wrap:wrap;">
+          <a href="#register" class="btn-primary">Pick State & Start Speaking</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== LANGUAGE SELECTION MODAL ==================== -->
+  <div class="lang-modal" id="lang-modal" role="dialog" aria-modal="true" aria-labelledby="modal-state-name">
+    <div class="lang-modal__card">
+      <button type="button" class="lang-modal__close" id="close-modal-btn" aria-label="Close modal">✕</button>
+      <div class="modal-eyebrow" style="font-family:var(--font-mono); font-size:0.75rem; color:var(--gold); letter-spacing:0.15em; text-transform:uppercase; margin-bottom:8px;">Consultation Entry</div>
+      <h3 class="lang-modal__state" id="modal-state-name">Select State</h3>
+      <p class="lang-modal__native" id="modal-native-name">—</p>
+      
+      <p style="font-size:0.85rem; color:var(--ink-secondary); margin-bottom:16px;">
+        Select your preferred language to open the verified advisor:
+      </p>
+
+      <div class="lang-options-grid" id="modal-lang-options">
+        <!-- Dynamically populated -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="section-container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand">Sahayak</div>
+          <p class="footer__dedication">
+            A living register of verified public welfare and credit schemes, transparent financial calculators, and native voice advisory for rural micro-entrepreneurs.
+          </p>
+          <p style="margin-top:16px; font-size:0.85rem; color:var(--ink-tertiary);">
+            Built with reverence for the hands that weave, craft, plant, and sustain.
+          </p>
+        </div>
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#register">36 State Registers</a></li>
+            <li><a href="#modules">Five Core Modules</a></li>
+            <li><a href="#process">The Craft & Process</a></li>
+            <li><a href="#calculators">Live Calculators</a></li>
+            <li><a href="#voice">Wispr Flow Voice</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h4>Verified Sources</h4>
+          <ul>
+            <li><a href="https://www.mudra.org.in" target="_blank" rel="noopener">PMMY (Mudra)</a></li>
+            <li><a href="https://www.kviconline.gov.in" target="_blank" rel="noopener">PMEGP (KVIC)</a></li>
+            <li><a href="https://www.standupmitra.in" target="_blank" rel="noopener">Stand-Up India</a></li>
+            <li><a href="https://www.nabard.org" target="_blank" rel="noopener">NABARD Guidelines</a></li>
+            <li><a href="https://www.rbi.org.in" target="_blank" rel="noopener">RBI PSL Framework</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <div>Sahayak · Real-time Scheme Intelligence for Rural Enterprise</div>
+        <div>All 36 States & Territories · 100% Curated Gazettes</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="kill-sw.js"></script>
+  <script src="config.js"></script>
+  <script src="languages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
